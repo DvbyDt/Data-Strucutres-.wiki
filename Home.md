@@ -1,1 +1,1 @@
-Welcome to the Data-Strucutres- wiki!
+Welcome to the Data-Strucutres
